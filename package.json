@@ -1,0 +1,14 @@
+{
+  "name": "smartchem",
+  "version": "1.0.0",
+  "description": "SmartChem Fullstack Application",
+  "main": "server/index.js",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "start-all": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
